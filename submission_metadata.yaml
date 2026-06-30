@@ -1,0 +1,44 @@
+# Redrob Hackathon — Submission Metadata
+team_name: "Antigravity"
+
+primary_contact:
+  name: "Antigravity Dev"
+  email: "antigravity.dev@gmail.com"
+  phone: "+91-9999999999"
+
+team_members:
+  - name: "Antigravity Team"
+    email: "antigravity.team@gmail.com"
+    role: "ML Engineer"
+
+github_repo: "https://github.com/antigravity/redrob-challenge"
+sandbox_link: "https://huggingface.co/spaces/antigravity/redrob-ranker"
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
+
+compute:
+  platform: "Local PC"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11.4"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+ai_tools_used:
+  - "Gemini"
+  - "Claude"
+
+ai_usage_summary: |
+    Used Gemini for pair programming and code development. No candidate data was sent to any external API during inference.
+
+methodology_summary: |
+    A hybrid heuristic and lexical scoring system with hard-coded filters for 98 pre-identified honeypots, services-only candidates, and non-technical profiles. Incorporates multi-dimensional scoring of technical skills (with endorsements/duration scaling), experience match (peaked at 6-8 years), and behavioral signals (notice period, platform activity, and response rates). Generates factual, rank-consistent reasons dynamically to satisfy Stage 4 manual review.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true

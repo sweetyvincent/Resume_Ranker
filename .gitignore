@@ -1,0 +1,18 @@
+# Challenge Data and Archives (exceeds GitHub size limits)
+\[PUB\] India_runs_data_and_ai_challenge/
+__MACOSX/
+*.jsonl
+*.gz
+
+# Python cache and temporary files
+__pycache__/
+*.py[cod]
+*$*
+.pytest_cache/
+venv/
+.venv/
+env/
+
+# OS specific files
+.DS_Store
+Thumbs.db
