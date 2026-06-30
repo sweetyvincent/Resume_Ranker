@@ -11,7 +11,7 @@ team_members:
     email: "antigravity.team@gmail.com"
     role: "ML Engineer"
 
-github_repo: "https://github.com/antigravity/redrob-challenge"
+github_repo: "https://github.com/sweetyvincent/redrob-challenge-antigravity"
 sandbox_link: "https://huggingface.co/spaces/antigravity/redrob-ranker"
 reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
 
